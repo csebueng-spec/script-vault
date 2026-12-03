@@ -1,0 +1,13 @@
+record_id,fault_type,field
+R0194,duplicate,record_id
+R0115,duplicate,record_id
+R0111,duplicate,record_id
+R0069,duplicate,record_id
+R0170,missing_mark,mark
+R0174,missing_mark,mark
+R0134,missing_mark,mark
+R0081,bad_batch,batch_id
+R0066,bad_batch,batch_id
+R0195,bad_batch,batch_id
+R0184,orphan,file_location
+R0121,orphan,file_location
